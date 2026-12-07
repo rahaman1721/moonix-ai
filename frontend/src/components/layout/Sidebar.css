@@ -1,0 +1,174 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap");
+
+.sb {
+  --line: #262b33;
+  --raised: #1b1f25;
+  --muted: #8c94a0;
+  --text: #e7e9ec;
+  --blue: #6f93f5;
+  --red: #e5646a;
+  width: 232px;
+  min-width: 232px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 18px 12px;
+  border-right: 1px solid var(--line);
+  background: #0d0f12;
+  font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  z-index: 50;
+  box-sizing: border-box;
+}
+
+.sb * {
+  box-sizing: border-box;
+}
+
+.sb-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 8px 4px;
+}
+
+.sb-brand b {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  color: var(--text);
+}
+
+.sb-brand span {
+  display: block;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.sb-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sb-group + .sb-group {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.sb a, .sb button.sb-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+  background: transparent;
+  border: 0;
+  width: 100%;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  transition: all 0.15s ease;
+}
+
+.sb a:hover, .sb button.sb-link:hover {
+  background: var(--raised);
+  color: var(--text);
+}
+
+.sb a:focus-visible, .sb button.sb-link:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+}
+
+.sb a[aria-current="page"], .sb button.sb-link[aria-current="page"] {
+  background: var(--raised);
+  color: var(--text);
+}
+
+.sb a[aria-current="page"]::before, .sb button.sb-link[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  left: -12px;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--blue);
+}
+
+.sb svg {
+  flex: none;
+}
+
+.sb .tag {
+  margin-left: auto;
+  font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.sb .team-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin: 0 4px;
+  flex: none;
+}
+
+.sb .red .team-dot {
+  background: var(--red);
+}
+
+.sb .blue .team-dot {
+  background: var(--blue);
+}
+
+.sb-foot {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sb-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 8px 0;
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
+  color: var(--text);
+  font-size: 13.5px;
+}
+
+.sb-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #353b45;
+  background: var(--raised);
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.sb-user small {
+  display: block;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.2;
+}

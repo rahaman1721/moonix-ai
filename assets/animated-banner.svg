@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="900" height="96">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07111F"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#091E3A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="96" rx="12" fill="url(#bg)"/>
+  <rect x="0" y="92" width="900" height="4" rx="2" fill="url(#accent)">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="48" cy="48" r="18" fill="none" stroke="#38BDF8" stroke-width="2">
+    <animate attributeName="r" values="16;22;16" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.35;0.9" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="48" cy="48" r="7" fill="#F43F5E"/>
+  <text x="86" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">MOONIX AI — Autonomous Cyber Defence &amp; Red/Blue Agent Arena</text>
+  <text x="86" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">Next.js 15  ·  Three.js / R3F 3D Battlefield  ·  Python FastAPI  ·  OWASP ZAP / Semgrep / Nuclei</text>
+</svg>
