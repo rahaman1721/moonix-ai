@@ -19,7 +19,6 @@ export async function POST(req: NextRequest) {
     const body = await req.json().catch(() => ({}));
     const target = body.target || "PoojaCoconutScanAI.apk";
     const patchType = body.patchType || "nginx";
-    const patchCode = body.patchCode || "";
 
     // Register target as fortified in memory registry
     if (globalThis.patchedTargets) {
@@ -62,8 +61,9 @@ export async function POST(req: NextRequest) {
       },
       message: `Vision virtual patch successfully deployed for ${target}. Host hardened without downtime.`
     });
-  } catch (err: any) {
-    return NextResponse.json({ error: err.message || "Failed to deploy virtual patch" }, { status: 500 });
+  } catch (err: unknown) {
+    const msg = err instanceof Error ? err.message : "Failed to deploy virtual patch";
+    return NextResponse.json({ error: msg }, { status: 500 });
   }
 }
 
@@ -77,7 +77,8 @@ export async function DELETE(req: NextRequest) {
       if (baseName) globalThis.patchedTargets.delete(baseName.toLowerCase().trim());
     }
     return NextResponse.json({ success: true, message: `Patch reset for ${target}` });
-  } catch (err: any) {
-    return NextResponse.json({ error: err.message || "Failed to reset patch" }, { status: 500 });
+  } catch (err: unknown) {
+    const msg = err instanceof Error ? err.message : "Failed to reset patch";
+    return NextResponse.json({ error: msg }, { status: 500 });
   }
 }

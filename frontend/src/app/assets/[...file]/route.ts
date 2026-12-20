@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+import { NextRequest } from "next/server";
 import fs from "fs";
 import path from "path";
 
@@ -29,7 +29,7 @@ export async function GET(
         "Cache-Control": "public, max-age=31536000, immutable"
       }
     });
-  } catch (err: any) {
+  } catch {
     return new Response("Error loading asset", { status: 500 });
   }
 }

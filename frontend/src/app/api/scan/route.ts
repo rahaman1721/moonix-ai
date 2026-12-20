@@ -332,8 +332,8 @@ export async function POST(req: NextRequest) {
         },
         signal: AbortSignal.timeout(8000)
       });
-    } catch (err: any) {
-      fetchError = err.message || "Failed to reach target";
+    } catch (err: unknown) {
+      fetchError = err instanceof Error ? err.message : "Failed to reach target";
     }
 
     const latencyMs = Date.now() - startTime;
@@ -482,7 +482,8 @@ export async function POST(req: NextRequest) {
         express: `// Express.js Security Headers Middleware (Helmet)\napp.use(helmet({\n  hsts: { maxAge: 31536000, includeSubDomains: true, preload: true },\n  contentSecurityPolicy: { directives: { defaultSrc: ["'self'"] } },\n  frameguard: { action: 'sameorigin' },\n  noSniff: true\n}));`
       }
     });
-  } catch (error: any) {
-    return NextResponse.json({ error: error.message || "Internal scan error" }, { status: 500 });
+  } catch (error: unknown) {
+    const msg = error instanceof Error ? error.message : "Internal scan error";
+    return NextResponse.json({ error: msg }, { status: 500 });
   }
 }

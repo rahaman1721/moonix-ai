@@ -1,13 +1,11 @@
-import { NextRequest } from "next/server";
-
-export async function GET(req: NextRequest) {
+export async function GET() {
   let timer: ReturnType<typeof setInterval> | null = null;
 
   const stream = new ReadableStream({
     start(controller) {
       const encoder = new TextEncoder();
 
-      const sendEvent = (event: string, data: any) => {
+      const sendEvent = (event: string, data: Record<string, unknown>) => {
         try {
           const payload = `event: ${event}\ndata: ${JSON.stringify(data)}\n\n`;
           controller.enqueue(encoder.encode(payload));
