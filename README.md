@@ -119,8 +119,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#CyberSecurityAI #AppSec #NextJS #ThreeJS #FastAPI #OWASP #Semgrep #AIAgents #FullStackDeveloper #ChennaiJobs #SingaporeJobs #DubaiJobs #SaudiArabiaJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: CyberSecurityAI, AppSec, NextJS, ThreeJS, FastAPI, OWASP, Semgrep, AIAgents, FullStackDeveloper, ChennaiJobs, SingaporeJobs, DubaiJobs, SaudiArabiaJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
