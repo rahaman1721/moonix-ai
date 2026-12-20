@@ -303,7 +303,7 @@ export default function ConnectTargetModal({ open, onClose, onSubmit }: Props) {
             <label className="ctm-check">
               <input type="checkbox" checked={authorized} onChange={(e) => setAuthorized(e.target.checked)} />
               <span>
-                I'm authorized to test this target
+                I&apos;m authorized to test this target
                 <small>Only scan systems you own or have written permission to test.</small>
               </span>
             </label>
