@@ -24,6 +24,15 @@ MOONIX AI is an autonomous penetration testing platform that deploys intelligent
 
 The moon illuminates the darkness. MOONIX AI illuminates hidden vulnerabilities.
 
+---
+
+## 📸 Live 3D Cyber Defence Arena
+
+<div align="center">
+  <img src="docs/screenshots/01-moonix-3d-arena-dashboard.png" alt="MOONIX AI Autonomous Cyber Defence 3D Arena & Red/Blue Agent Matrix" width="840" />
+  <p><sub><b>MOONIX AI Live Dashboard</b> — Autonomous WANDA (Red Team) &amp; VISION (Blue Team) Swarms orchestrated around the real-time 3D Holographic Cyber Battlefield</sub></p>
+</div>
+
 ## ⚔️ How It Works
 
 1. **Connect** your authorized application (website, API, mobile app, or source code)
